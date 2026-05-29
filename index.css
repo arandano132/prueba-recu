@@ -1,0 +1,38 @@
+.titulo {
+    text-align: center;
+    font-size: 45px;
+    color: rgb(14, 173, 46);
+    
+}
+
+img { 
+    width: 1500px;
+    height: 400px;
+    
+}
+
+.Informacion {
+    text-align: center;
+    font-size: 20px;
+    color: rgb(10, 10, 10);
+}
+
+.menu {
+   position: absolute;
+   top: 150px;
+   margin-left: 1300px;
+}
+
+.formulario{
+    color: gray;
+    background-color: rgb(110, 106, 106);
+    width: 100%;
+    max-width: 350px;
+    padding: 20px;
+    margin-left: 1000px;
+
+}
+
+body {
+    background-color: rgb(38, 121, 176);
+}
